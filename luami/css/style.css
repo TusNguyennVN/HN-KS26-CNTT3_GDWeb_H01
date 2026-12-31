@@ -105,6 +105,7 @@ h1 {
 }
 
 .card-list {
+  display: flex;
   /* HOAN_THIEN */
 }
 
