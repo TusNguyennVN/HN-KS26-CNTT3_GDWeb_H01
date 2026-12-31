@@ -266,3 +266,51 @@ tfoot td {
 
 /* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
 /* PHA_2 */
+
+/* --- Quy tắc gốc: điện thoại (dưới 768px) --- */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.header-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.75rem;
+}
+
+/* Cho ô tìm kiếm co lại để màn 320px không bị cuộn ngang */
+.search-form input {
+  min-width: 0;
+}
+
+.card-list {
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.card {
+  flex-basis: 100%;
+}
+
+/* --- Từ 768px: header một hàng, 2 thẻ mỗi hàng --- */
+@media (min-width: 768px) {
+  .header-inner {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .card {
+    flex-basis: 48%;
+  }
+}
+
+/* --- Từ 1024px: 3 thẻ mỗi hàng --- */
+@media (min-width: 1024px) {
+  .card {
+    flex-basis: 31%;
+  }
+}
